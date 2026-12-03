@@ -19,12 +19,7 @@ Everything between the markers below is rewritten automatically every few hours 
 ### Recent activity
 
 <!--RECENT_ACTIVITY:START-->
-- Pushed 1 commit to [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 31 Oct 2026
-- Created a new branch in [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 01 Nov 2026
-- Pushed 1 commit to [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 31 Oct 2026
-- Pushed 1 commit to [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 31 Oct 2026
-- Pushed 1 commit to [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 31 Oct 2026
-- Pushed 1 commit to [UdayKumar08/energyops-backend](https://github.com/UdayKumar08/energyops-backend) on 30 Oct 2026
+No public activity in the last few weeks.
 <!--RECENT_ACTIVITY:END-->
 
 ### Recently updated repositories
@@ -43,7 +38,7 @@ Everything between the markers below is rewritten automatically every few hours 
 I have 6 public repositories, 3 stars across them, 0 followers, and I spend most of my public time in Python, Jupyter Notebook.
 <!--STATS:END-->
 
-_Last refreshed: <!--UPDATED:START-->02 Dec 2026, 02:42 UTC<!--UPDATED:END-->_
+_Last refreshed: <!--UPDATED:START-->03 Dec 2026, 07:31 UTC<!--UPDATED:END-->_
 
 ## Get in touch
 
