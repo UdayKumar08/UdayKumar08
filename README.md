@@ -1,16 +1,26 @@
 # Hi, I'm Uday
 
-I'm an AI engineer based in London, building production multi-agent systems for regulated banking and retail clients. Most of my days go into designing retrieval pipelines, orchestrating agents, and making sure the whole thing is observable, safe, and cheap enough to run at scale. My systems have handled over 10,000 requests a day, and careful engineering around caching, routing, and model choice has cut API costs by 38 percent, while production RAG pipelines on AWS have held 99.7 percent uptime.
+I'm a Senior AI Engineer based in London. I build LLM, RAG and multi-agent systems in Python, with close to 5 years of commercial experience across AI engineering and data science. I care most about evaluation, testing and monitoring, so that AI features are measured before they reach users.
 
-I currently work as an AI Engineer at SupraCloud. Before that I was a Machine Learning Engineer at Tata Consultancy Services, where I built game content generation and recommendation systems for EA Sports, and a Data Scientist at HCL Technologies. I hold an MSc in Data Science from the University of Essex, where my project looked at stock market prediction with LSTM and GRU models. I speak English and French.
+## Experience
+
+- **SupraCloud**, Senior AI Engineer, Feb 2026 to present. Multi-agent LLM workflows, emergency detection and LLM evaluation for a wearable product in development.
+- **HCLTech**, AI Engineer (GenAI), Aug 2024 to Jan 2026. RAG over banking policy and compliance documents that improved retrieval relevance by 55%, and FastAPI services at 99.8% uptime.
+- **TCS**, Data Scientist, Feb 2021 to Aug 2023. Forecasting models with 89% accuracy, and segmentation and pricing tests that increased premium conversions by 32%.
+- **Social Prachaar**, Machine Learning Engineer Intern, Mar 2020 to Feb 2021. Recommendation pipeline with Python, Kafka and Redis.
+
+I hold an MSc in Data Science with Merit from the University of Essex.
 
 ## What I work with
 
-My core stack is Python, FastAPI, LangChain, and LangGraph, with RAG pipelines backed by Pinecone and FAISS. I deploy on Azure and AWS using Docker and GitHub Actions, and I trace and evaluate LLM behaviour with Langfuse. I also write TypeScript and Node.js backend services, have built Slack and Microsoft Teams applications, and have deployed self-hosted open weight models when a project needed to keep data in house. Cursor and Claude Code are part of my daily workflow.
+- **AI and LLM** LangGraph, LangChain, MCP, RAG, semantic search, LLM evaluation, Ollama
+- **Backend and deployment** Python, FastAPI, PostgreSQL, Redis, Docker, GitHub Actions, Langfuse
+- **Data and ML** SQL, PySpark, Azure Databricks, AWS SageMaker, MLflow, Airflow, Kafka, A/B testing
 
-## What I'm building
+## Personal projects
 
-I keep a few personal projects going alongside client work. The Banking AI Agent is a prototype for tiered customer support that combines input safety checks, intent classification, routing, RAG retrieval, ReAct style tool use, output safety, and PII handling, all running locally through Docker Compose with Terraform configs for AWS ECS. MultiMind Agent is my sandbox for multi-agent coordination patterns. EnergyOps AI is a multi-tenant energy operations platform built with Next.js, FastAPI, LangGraph, MCP, and Azure, which I'm developing step by step through small, tested pull requests.
+- [**Banking AI Agent**](https://github.com/UdayKumar08/banking-ai-agent) is a working prototype of a banking support agent. It has prompt-injection screening, intent routing, hybrid search with reranking, tool calls against a mock banking API, PII masking and an evaluation harness.
+- [**EnergyOps AI**](https://github.com/UdayKumar08/energyops-backend) is an energy analytics platform in progress. It uses FastAPI, PostgreSQL, LangGraph agents and an MCP server, with data isolation between organisations and 700+ automated tests.
 
 ## Live from GitHub
 
@@ -42,4 +52,4 @@ _Last refreshed: <!--UPDATED:START-->23 Dec 2026, 23:01 UTC<!--UPDATED:END-->_
 
 ## Get in touch
 
-I'm open to AI Engineer, GenAI Architect, and Data Science roles. The easiest way to reach me is on LinkedIn at https://www.linkedin.com/in/uday-data-ai-engineer/ and I'm always happy to talk about agent architectures, RAG quality, or getting LLM systems into production safely.
+I'm open to AI Engineer, Forward Deployed Engineer, Machine Learning Engineer and Data Scientist roles. The easiest way to reach me is on LinkedIn at https://www.linkedin.com/in/uday-ai-engineer/
