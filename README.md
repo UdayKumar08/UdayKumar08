@@ -1,6 +1,6 @@
 # Hi, I'm Uday
 
-I'm a Senior AI Engineer based in London. I build LLM, RAG and multi-agent systems in Python, with close to 5 years of commercial experience across AI engineering and data science. I care most about evaluation, testing and monitoring, so that AI features are measured before they reach users.
+I'm a Senior AI Engineer based in London. I build LLM, RAG and multi-agent systems in Python, and my background covers AI engineering and data science. I care most about evaluation, testing and monitoring, so that AI features are measured before they reach users.
 
 ## Experience
 
